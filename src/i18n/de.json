@@ -1,0 +1,79 @@
+{
+  "tc": {
+    "cmd": {
+      "help": "Hilfe:\nVerfügbare Chat-Kommandos:\n<color=red>/PH_PLUGIN_CMD status</color> zeigt plugin infos an\n<color=red>/PH_PLUGIN_CMD open</color> öffnet das Pluginmenü\n<color=red>/PH_PLUGIN_CMD help</color> zeigt diese Hilfe an\n\n<color=yellow>Tipp:</color> Binde den Befehl <color=red>/PH_PLUGIN_CMD open</color> an eine Taste der Maus oder Tastatur.",
+      "status": "🔎 Plugin Status\n➡️ Plugin version: PH_VERSION\n➡️ Installierte Sprachen: PH_LANG_AVAILABLE\n➡️ Deine Sprache: PH_LANGUAGE\n➡️ Verwendete Sprache: PH_USEDLANG"
+    },
+    "data": {
+      "desc": "Hier kannst du gespeicherte Spielerdaten für PH_PLUGIN_NAME ansehen.",
+      "empty": "Für dieses Plugin sind noch keine gespeicherten Spielerdaten verfügbar.",
+      "title": "Gespeicherte Daten für PH_PLUGIN_NAME"
+    },
+    "err": {
+      "cmd": {
+        "unknown": "Unbekanntes Kommando tippe <color=red>/PH_PLUGIN_CMD help</color> für Hilfe."
+      }
+    },
+    "msg": {
+      "plugin": {
+        "welcome": "ℹ️ <color=#F00000>PH_PLUGIN_NAME</color> | <color=#F0F000>vPH_PLUGIN_VERSION</color> | <color=#C0C0C0>/PH_PLUGIN_CMD</color> | geladen!"
+      }
+    },
+    "settings": {
+      "desc": "Hier kannst du spielerbezogene Einstellungen für PH_PLUGIN_NAME anpassen.",
+      "empty": "Für PH_PLUGIN_NAME sind noch keine Spieler-Einstellungen verfügbar.",
+      "title": "Plugin Einstellungen für PH_PLUGIN_NAME"
+    },
+    "setting": {
+      "enablewelcomemessage": {
+        "desc": "Wenn aktiv, sendet dieses Plugin eine Willkommensnachricht, wenn ein Spieler beitritt.",
+        "label": "Willkommensnachricht"
+      },
+      "logging": {
+        "desc": "Logging-Ausgabe und Detailgrad.",
+        "label": "Protokollierung"
+      },
+      "loglevel": {
+        "desc": "Steuert die Logging-Ausgabe des Plugins.",
+        "label": "Log-Level"
+      },
+      "playermessages": {
+        "desc": "Nachrichten, die dieses Plugin direkt an Spieler sendet.",
+        "label": "Spielernachrichten"
+      },
+      "reloadonchange": {
+        "desc": "Wenn aktiv, lädt dieses Plugin Einstellungen neu, wenn settings.properties geändert wird.",
+        "label": "Bei Änderung neu laden"
+      },
+      "runtime": {
+        "desc": "Reload- und Wartungsverhalten zur Laufzeit.",
+        "label": "Laufzeit"
+      }
+    },
+    "inventoryutils": {
+      "info": {
+        "panel": {
+          "info": "<b>PH_PLUGIN_NAME</b>\nVersion: PH_PLUGIN_VERSION\nBefehl: /PH_PLUGIN_CMD\nAktiviere den Item-Merger in den persönlichen Einstellungen.",
+          "status": "<b>PH_PLUGIN_NAME</b>\nWillkommensnachricht: PH_WELCOME_MESSAGE"
+        }
+      }
+    },
+    "merger": {
+      "show": "Item-Merger anzeigen",
+      "info": "Info und Status",
+      "drop": "Stapel hier ablegen",
+      "hint": "Wähle zwei oder drei Stapel mit verschiedenen Modifikatoren.",
+      "invalid": "Wähle passende Stapel aus verschiedenen Plätzen mit unterschiedlichen Modifikatoren.",
+      "result": "{qty} × {mod} · Stapel: {n}",
+      "warning": "Höhere Modifikatoren gehen beim Zusammenführen dauerhaft verloren.",
+      "merge": "Zusammenführen",
+      "tooltip": "{qty} × {item}\nModifikator: {mod}\nKlicken entfernt die Auswahl.",
+      "stale": "Ein Stapel hat sich geändert. Bitte erneut auswählen.",
+      "tie": "{qty} × {mod} · Stapel: {n}\nBei Gleichstand zählt der linke der gleichwertigen Stapel.",
+      "confirm": "{qty} × {item} mit dem Modifikator {mod} zusammenführen? Ergebnis: {n} Stapel. Alle anderen Modifikatoren, auch höherwertige, gehen dauerhaft verloren.",
+      "success": "Stapel zusammengeführt.",
+      "restored": "Ursprüngliche Stapel wiederhergestellt.",
+      "uncertain": "Vorgang gesperrt. Bitte einen Admin um Prüfung bitten."
+    }
+  }
+}
