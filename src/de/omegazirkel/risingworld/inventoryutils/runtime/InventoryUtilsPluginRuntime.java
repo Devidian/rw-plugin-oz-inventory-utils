@@ -48,7 +48,7 @@ public final class InventoryUtilsPluginRuntime {
         uiRegistrations.add(panels::close);
         panels.start(plugin);
         uiRegistrations.add(() -> PluginShortcutVisibility.unregister(pluginName));
-        PluginShortcutVisibility.register(pluginName, player -> true);
+        PluginShortcutVisibility.register(pluginName, player -> InventoryUtilsPlayerPluginSettings.shortcutVisible(pluginName, player));
         uiRegistrations.add(() -> InventoryOverlayButtons.unregisterButtons(pluginName));
         InventoryOverlayButtons.registerButton(pluginName, pluginName, "inventory-utils",
                 event -> gui.openMainMenu(event.getPlayer()));

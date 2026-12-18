@@ -1,5 +1,8 @@
 {
   "tc": {
+    "shortcut": {
+      "visible": "Show plugin shortcut"
+    },
     "cmd": {
       "help": "Help:\nAvailable chat commands:\n<color=red>/PH_PLUGIN_CMD status</color> shows plugin infos\n<color=red>/PH_PLUGIN_CMD open</color> opens the plugin menu\n<color=red>/PH_PLUGIN_CMD help</color> shows this help\n\n<color=yellow>Tip:</color> Bind the command <color=red>/PH_PLUGIN_CMD open</color> to a mouse button or keyboard key.",
       "status": "🔎 Plugin Status\n➡️ Plugin version: PH_VERSION\n➡️ Installed languages: PH_LANG_AVAILABLE\n➡️ Your language: PH_LANGUAGE\n➡️ Used language: PH_USEDLANG\n➡️ Translated by: Devidian"

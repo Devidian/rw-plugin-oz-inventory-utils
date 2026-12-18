@@ -1,5 +1,8 @@
 {
   "tc": {
+    "shortcut": {
+      "visible": "Plugin-Verknüpfung anzeigen"
+    },
     "cmd": {
       "help": "Hilfe:\nVerfügbare Chat-Kommandos:\n<color=red>/PH_PLUGIN_CMD status</color> zeigt plugin infos an\n<color=red>/PH_PLUGIN_CMD open</color> öffnet das Pluginmenü\n<color=red>/PH_PLUGIN_CMD help</color> zeigt diese Hilfe an\n\n<color=yellow>Tipp:</color> Binde den Befehl <color=red>/PH_PLUGIN_CMD open</color> an eine Taste der Maus oder Tastatur.",
       "status": "🔎 Plugin Status\n➡️ Plugin version: PH_VERSION\n➡️ Installierte Sprachen: PH_LANG_AVAILABLE\n➡️ Deine Sprache: PH_LANGUAGE\n➡️ Verwendete Sprache: PH_USEDLANG"
