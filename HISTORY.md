@@ -1,5 +1,9 @@
 # History
 
+## Unreleased
+
+- Merger uses the Tools inventory sidebar and ItemSlot. Selection checks, confirmation and recovery stay in Inventory Utils.
+
 ## OZ Inventory Utils 0.1.0
 
 Combine two or three compatible stacks with different modifiers directly in your inventory. Drop stacks onto the slots to preview the result. Click an icon to clear that selection. Nothing changes until you confirm.

@@ -33,7 +33,7 @@ public final class InventoryUtilsRuntime {
 
     public void enable() {
         running = true;
-        if (oz.toolsAvailable()) {
+        if (oz.inventoryUiAvailable()) {
             try {
                 ui = new InventoryUtilsPluginRuntime(plugin);
                 ui.enable();

@@ -40,11 +40,13 @@ public class OzIntegrationTest {
         PluginManager.tools = (net.risingworld.api.Plugin) isolated.loadClass(OZInventoryUtils.class.getName())
                 .getConstructor().newInstance();
         assertTrue(oz.toolsAvailable());
+        assertFalse(oz.inventoryUiAvailable());
         assertFalse(oz.shortcutAvailable());
         assertFalse(oz.eventsAvailable());
         assertEquals(UNAVAILABLE, transfer());
         PluginManager.tools = new OZInventoryUtils();
         assertTrue(oz.shortcutAvailable());
+        assertTrue(oz.inventoryUiAvailable());
     }
 
     @Test

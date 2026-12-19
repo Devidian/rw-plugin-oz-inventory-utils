@@ -15,7 +15,7 @@ import de.omegazirkel.risingworld.OZTools;
 import de.omegazirkel.risingworld.tools.I18n;
 import de.omegazirkel.risingworld.tools.PlayerSettings;
 import net.risingworld.api.objects.Player;
-import net.risingworld.api.ui.UITarget;
+import de.omegazirkel.risingworld.tools.ui.InventorySidebar;
 
 /** Keep UI lifetime separate from the persistent opt-in. */
 public final class MergerPanels {
@@ -84,7 +84,7 @@ public final class MergerPanels {
         if (!enabled(player)) return;
         var panel = new MergerPanel(player, i18n, dispatcher, blocked, merger);
         panels.put(id, panel);
-        player.addUIElement(panel, UITarget.Inventory);
+        InventorySidebar.register(player, "oz.inventoryutils.merger", 300, panel);
     }
 
     public void close() {

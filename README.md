@@ -1,6 +1,6 @@
 # OZ - Inventory Utils
 
-With OZ Tools, the merger is visible by default. Turn **Show Item Merger** off in personal plugin settings to hide it. Your choice persists across reconnects. Open the player inventory and drop two or three different stacks onto the panel. Drop again to replace a selection or click the item to clear it. Hover over each icon to see its quantity and modifier. Closing the inventory discards the selection. The Tools Item Inspector remains independent.
+With a sidebar-capable OZ Tools build, the merger is visible by default. Turn **Show Item Merger** off in personal plugin settings to hide it. Your choice persists across reconnects. Open the player inventory and drop two or three different stacks onto the panel. Drop again to replace a selection or click the item to clear it. Hover over each icon to see its quantity and modifier. Closing the inventory discards the selection. The Tools Item Inspector remains independent.
 
 Choose **Merge** and review the native confirmation. Yes permanently replaces all other modifiers with the displayed one. No leaves your inventory untouched. Only stacks with differing modifiers are eligible. Native sorting and ordinary compaction stay in the game.
 
@@ -22,7 +22,7 @@ For manual review, preserve the world and plugin database together. Inspect the 
 
 ## Installation
 
-Install OZ Tools 0.36.1 and extract the release ZIP into the Rising World Plugins folder. Keep the OZInventoryUtils directory and its existing world databases together during updates.
+Build and install the matching OZ Tools checkout with InventorySidebar and ItemSlot before this plugin. Older providers retain standalone commands. Extract the release ZIP into the Rising World Plugins folder. Keep the OZInventoryUtils directory and its existing world databases together during updates.
 
 ## Development
 

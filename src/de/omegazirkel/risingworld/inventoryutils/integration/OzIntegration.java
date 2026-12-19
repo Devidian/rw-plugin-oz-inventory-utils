@@ -68,6 +68,11 @@ public final class OzIntegration implements AutoCloseable {
         return new Shortcut(item.getConstructor(String.class, String.class, String.class, Callback.class), register);
     }
 
+    public boolean inventoryUiAvailable() {
+        return toolsAvailable() && optional(() -> type("ui.InventorySidebar")) != null
+                && optional(() -> type("ui.ItemSlot")) != null;
+    }
+
     public boolean shortcutAvailable() {
         return toolsAvailable() && shortcut != null;
     }

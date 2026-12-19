@@ -1,5 +1,7 @@
 # PLANS.md
 
+- [ ] Verify inventory sidebar alignment, visibility and interaction after reload in game.
+
 Planning is stored in repository-local docs.
 
 - [Inventory merger acceptance](docs/active/optional-oz.md)

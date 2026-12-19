@@ -20,8 +20,8 @@ import de.omegazirkel.risingworld.tools.ui.OZUIElement;
 import de.omegazirkel.risingworld.tools.ui.theme.UITheme;
 import net.risingworld.api.events.player.ui.PlayerUIElementClickEvent;
 import net.risingworld.api.events.player.ui.PlayerUIElementDropItemEvent;
-import net.risingworld.api.ui.style.ScaleMode;
-import net.risingworld.api.ui.style.StyleKeyword;
+import de.omegazirkel.risingworld.tools.ui.InventorySidebar;
+import de.omegazirkel.risingworld.tools.ui.ItemSlot;
 import net.risingworld.api.objects.Item;
 import net.risingworld.api.objects.Player;
 import net.risingworld.api.ui.UIElement;
@@ -36,7 +36,7 @@ final class MergerPanel extends OZUIElement {
     private Object pending;
     private MergePreview plan;
     private final Selection[] selections = new Selection[3];
-    private final UIElement[] slots = new UIElement[3];
+    private final ItemSlot[] slots = new ItemSlot[3];
     private final I18n i18n;
     private final UILabel preview;
     private final Player owner;
@@ -49,9 +49,6 @@ final class MergerPanel extends OZUIElement {
         this.blocked = blocked;
         this.i18n = i18n;
         owner = player;
-        // Inspector extends upwards from 20.5% in the right column.
-        setPivot(Pivot.UpperLeft);
-        setPosition(78, 42, true);
         setSize(280, 208, false);
         setBorder(1);
         setBorderColor(UITheme.color("panel.border", 0xF2BF4099));
@@ -88,7 +85,7 @@ final class MergerPanel extends OZUIElement {
     }
 
     private void addSlot(int index) {
-        var target = new UIElement() {
+        var target = new ItemSlot(72, 72) {
             @Override public void onClick(PlayerUIElementClickEvent event) {
                 if (!active(event.getPlayer()) || selections[index] == null) return;
                 selections[index] = null;
@@ -104,30 +101,24 @@ final class MergerPanel extends OZUIElement {
             }
         };
         target.setDroppable(true);
-        target.setBorder(1);
-        target.setBorderColor(UITheme.color("container.border", 0xF2BF407A));
-        target.setBackgroundColor(UITheme.color("input.background", 0x10100EE8));
-        target.style.backgroundImageScaleMode.set(ScaleMode.ScaleToFit);
         slots[index] = target;
         place(target, 16 + index * 88, 9, 72, 72);
     }
 
     private void display(int index, Selection selection) {
-        UIElement target = slots[index];
+        ItemSlot target = slots[index];
         target.setClickable(selection != null);
         if (selection == null) {
-            target.style.backgroundImage.set(StyleKeyword.None);
+            target.clear();
             target.setTextTooltip(text("drop"));
         } else {
             Item item = selection.handle();
             Source source = selection.snapshot();
-            target.style.backgroundImage.set(item.getDefinition().getIcon(item.getVariant()));
-            target.setTextTooltip(text("tooltip")
+            target.showItemWithTooltip(item, text("tooltip")
                     .replace("{qty}", Integer.toString(source.count()))
                     .replace("{item}", item.getLocalizedName(OZTools.getPlayerLanguage(owner)))
                     .replace("{mod}", source.modifier().name()));
         }
-        target.updateStyle();
     }
 
     private boolean active(Player player) {
@@ -222,6 +213,6 @@ final class MergerPanel extends OZUIElement {
         attached = false;
         pending = null;
         Arrays.fill(selections, null);
-        if (owner.isConnected()) owner.removeUIElement(this);
+        InventorySidebar.unregister(owner, this);
     }
 }
