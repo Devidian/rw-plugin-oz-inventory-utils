@@ -1,1 +1,0 @@
-- Hide the plugin shortcut by default and let each player enable it in settings.

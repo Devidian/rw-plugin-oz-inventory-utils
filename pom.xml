@@ -8,7 +8,7 @@
 
     <groupId>com.github.devidian</groupId>
     <artifactId>rw-plugin-oz-inventory-utils</artifactId>
-    <version>0.1.0</version>
+    <version>0.2.0</version>
 
     <name>OZInventoryUtils</name>
     <description>Confirmed inventory stack merging with modifier previews and SQLite recovery.</description>
@@ -40,7 +40,7 @@
         <dependency>
             <groupId>com.github.devidian</groupId>
             <artifactId>rw-plugin-oz-tools</artifactId>
-            <version>0.38.2</version>
+            <version>0.39.0</version>
             <scope>provided</scope>
             <optional>true</optional>
         </dependency>

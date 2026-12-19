@@ -1,6 +1,6 @@
 # PLANS.md
 
-- [ ] Verify inventory sidebar alignment, visibility and interaction after reload in game.
+- [x] Shared inventory UI accepted on Development on 2026-12-19.
 
 Planning is stored in repository-local docs.
 

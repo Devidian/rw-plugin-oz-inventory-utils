@@ -2,7 +2,10 @@
 
 ## Unreleased
 
+## [0.2.0] - 2026-12-19
+
 - Merger uses the Tools inventory sidebar and ItemSlot. Selection checks, confirmation and recovery stay in Inventory Utils.
+- Hide the plugin shortcut by default and let each player enable it in settings.
 
 ## OZ Inventory Utils 0.1.0
 
